@@ -506,7 +506,7 @@
 
   <!-- Bottom footer -->
   <rect x="20" y="180" width="7" height="7" fill="#D64531"/>
-  <text x="33" y="187" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.0">GITHUB GRAPHQL · PRESS PLATE IV · 24 TARGETS</text>
+  <text x="33" y="187" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.0">GITHUB GRAPHQL · 24 TARGETS · UPDATED 2026-12-23</text>
   <text x="720" y="187" text-anchor="end" fill="#F2ECE1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" opacity="1">SCORE 0<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.0233;0.0243;0.96;1" dur="31.88s" repeatCount="indefinite"/></text>
   <text x="720" y="187" text-anchor="end" fill="#F2ECE1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" opacity="0">SCORE 3<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0233;0.0243;0.0635;0.0655;1" dur="31.88s" repeatCount="indefinite"/></text>
   <text x="720" y="187" text-anchor="end" fill="#F2ECE1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" opacity="0">SCORE 4<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0625;0.0635;0.1027;0.1047;1" dur="31.88s" repeatCount="indefinite"/></text>
