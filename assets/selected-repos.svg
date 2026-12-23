@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Selected repositories grid">
+  <rect width="880" height="260" fill="#12110E"/>
+  <text x="0" y="16" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">SELECTED REPOSITORIES</text>
+  <line x1="0" y1="26" x2="880" y2="26" stroke="#2A2722" stroke-width="1"/>
+
+  <!-- Card 1: Meshery -->
+  <g transform="translate(0, 40)">
+    <rect width="430" height="102" fill="#161511" stroke="#2A2722"/>
+    <rect width="4" height="102" fill="#D64531"/>
+    <text x="20" y="24" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.3">01 · CNCF / LFX</text>
+    <text x="412" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">9 MERGED</text>
+    <text x="20" y="52" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="20" font-weight="700">meshery/meshery</text>
+    <text x="20" y="74" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Cloud native manager — server parsing, CLI path resolution,</text>
+    <text x="20" y="90" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">UI lifecycle fixes, Vitest suites &amp; audit guardrails docs.</text>
+  </g>
+
+  <!-- Card 2: Darnit -->
+  <g transform="translate(450, 40)">
+    <rect width="430" height="102" fill="#161511" stroke="#2A2722"/>
+    <rect width="4" height="102" fill="#D64531"/>
+    <text x="20" y="24" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.3">02 · OPENSSF / LFX</text>
+    <text x="412" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">4 MERGED</text>
+    <text x="20" y="52" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="20" font-weight="700">darnitdevorg/darnit</text>
+    <text x="20" y="74" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Compliance framework — Amber run verification, env var</text>
+    <text x="20" y="90" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">substitution, severity filtering &amp; UTF-8 subprocess handling.</text>
+  </g>
+
+  <!-- Card 3: BEAR Pilot -->
+  <g transform="translate(0, 158)">
+    <rect width="430" height="102" fill="#161511" stroke="#2A2722"/>
+    <rect width="4" height="102" fill="#E8E2D5"/>
+    <text x="20" y="24" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.3">03 · OPENSSF / BEAR</text>
+    <text x="412" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">PYTHON</text>
+    <text x="20" y="52" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="20" font-weight="700">bear-inherited-risk-pilot</text>
+    <text x="20" y="74" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Zero-dependency Python pilot measuring inherited risk across</text>
+    <text x="20" y="90" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">npm &amp; PyPI via deps.dev, Scorecard, OSV &amp; CycloneDX SBOMs.</text>
+  </g>
+
+  <!-- Card 4: EnvSentry -->
+  <g transform="translate(450, 158)">
+    <rect width="430" height="102" fill="#161511" stroke="#2A2722"/>
+    <rect width="4" height="102" fill="#E8E2D5"/>
+    <text x="20" y="24" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.3">04 · NODE.JS / CLI</text>
+    <text x="412" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">JAVASCRIPT</text>
+    <text x="20" y="52" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="20" font-weight="700">EnvSentry</text>
+    <text x="20" y="74" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Lightweight, zero-dependency environment configuration (.env)</text>
+    <text x="20" y="90" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">validator CLI and Node.js library for reliable deployments.</text>
+  </g>
+</svg>
