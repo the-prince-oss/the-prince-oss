@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="118" viewBox="0 0 430 118" role="img" aria-label="meshery/meshery">
+  <rect width="430" height="118" rx="4" fill="#161511" stroke="#2A2722"/>
+  <rect width="430" height="3.5" rx="2" fill="#D64531"/>
+  <text x="20" y="26" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2">PLATE I · CNCF / LFX</text>
+  <text x="410" y="26" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">9 MERGED</text>
+  <text x="20" y="54" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" font-weight="700">meshery/meshery</text>
+  <text x="20" y="76" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Server parsing, CLI path resolution, UI lifecycle fixes,</text>
+  <text x="20" y="92" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Vitest suites &amp; audit guardrails documentation.</text>
+  <text x="20" y="108" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">TypeScript · React · Node · Upstream OSS</text>
+</svg>
