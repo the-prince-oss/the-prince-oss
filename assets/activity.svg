@@ -2,7 +2,7 @@
   <rect width="880" height="210" fill="#12110E"/>
   <rect x="0.5" y="0.5" width="879" height="209" fill="none" stroke="#2A2722"/>
   <text x="20" y="24" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="13" font-weight="700" letter-spacing="1.2">CONTRIBUTION ACTIVITY</text>
-  <text x="860" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">@THE-PRINCE-OSS · LIVE SNAPSHOT</text>
+  <text x="860" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">■ SPACE SHOOTER · LIVE SVG</text>
   <line x1="20" y1="34" x2="860" y2="34" stroke="#2A2722" stroke-width="1"/>
   <text x="20" y="72" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">MON</text>
   <text x="20" y="102" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">WED</text>
@@ -383,18 +383,49 @@
   <rect x="794" y="184" width="10" height="10" rx="2" fill="#D64531"/>
   <rect x="808" y="184" width="10" height="10" rx="2" fill="#F2ECE1"/>
   <text x="826" y="194" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">MORE</text>
-  <!-- Space Shooter ship + laser (pure SVG animation) -->
-  <g transform="translate(0, 0)">
+  <!-- Enhanced Space Shooter (pure SVG animation) -->
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle runway line -->
+  <line x1="48" y1="173" x2="840" y2="173" stroke="#23201B" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Ship group patrolling runway -->
+  <g transform="translate(80, 156)">
     <animateTransform attributeName="transform" type="translate"
-      values="80,158; 790,158; 420,158; 160,158; 640,158; 80,158"
-      dur="18s" repeatCount="indefinite" />
-    <!-- Laser pulse -->
-    <rect x="-1.5" y="-12" width="3" height="10" rx="1" fill="#D64531">
-      <animate attributeName="y" values="-10; -96; -10" dur="1.8s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1; 0.9; 0; 0" keyTimes="0; 0.45; 0.5; 1" dur="1.8s" repeatCount="indefinite" />
+      values="90,156; 760,156; 460,156; 180,156; 650,156; 90,156"
+      keyTimes="0; 0.25; 0.48; 0.7; 0.88; 1"
+      dur="20s" repeatCount="indefinite" />
+
+    <!-- Twin laser bolts -->
+    <rect x="-5" y="-12" width="2.2" height="11" rx="1" fill="#D64531" filter="url(#glow)">
+      <animate attributeName="y" values="-10; -104; -10" dur="1.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1; 0.95; 0; 0" keyTimes="0; 0.55; 0.6; 1" dur="1.4s" repeatCount="indefinite" />
     </rect>
-    <!-- Ship body -->
-    <polygon points="0,0 -8,14 0,10 8,14" fill="#F2ECE1" stroke="#D64531" stroke-width="1"/>
-    <circle cx="0" cy="7" r="1.8" fill="#D64531"/>
+    <rect x="2.8" y="-12" width="2.2" height="11" rx="1" fill="#D64531" filter="url(#glow)">
+      <animate attributeName="y" values="-10; -104; -10" dur="1.4s" begin="0.12s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1; 0.95; 0; 0" keyTimes="0; 0.55; 0.6; 1" dur="1.4s" begin="0.12s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Hit spark burst near top of shot -->
+    <g transform="translate(0, -104)" opacity="0">
+      <animate attributeName="opacity" values="0; 0; 1; 0" keyTimes="0; 0.52; 0.58; 0.78" dur="1.4s" repeatCount="indefinite" />
+      <circle cx="0" cy="0" r="2.5" fill="#F2ECE1"/>
+      <line x1="-8" y1="0" x2="8" y2="0" stroke="#D64531" stroke-width="1.2"/>
+      <line x1="0" y1="-6" x2="0" y2="6" stroke="#D64531" stroke-width="1.2"/>
+    </g>
+
+    <!-- Engine thruster flame -->
+    <polygon points="-3.5,14 0,21 3.5,14" fill="#E09F3E" filter="url(#glow)">
+      <animate attributeName="points" values="-3.5,14 0,20 3.5,14; -3.5,14 0,24 3.5,14; -3.5,14 0,20 3.5,14" dur="0.35s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Sleek delta ship body -->
+    <polygon points="0,-2 -12,15 -4,11 0,14 4,11 12,15" fill="#F2ECE1" stroke="#D64531" stroke-width="1"/>
+    <polygon points="0,2 -3,9 3,9" fill="#D64531"/>
   </g>
 </svg>
