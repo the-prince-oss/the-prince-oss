@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate assets/activity.svg (Editorial Zine Space Shooter) from GitHub GraphQL."""
 
+import datetime
 import json
 import os
 import urllib.request
@@ -172,7 +173,7 @@ def render_svg(cal):
     <circle cx="0" cy="-2" r="2" fill="#D64531"/>
   </g>
   <rect x="20" y="180" width="7" height="7" fill="#D64531"/>
-  <text x="33" y="187" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.0">GITHUB GRAPHQL · PRESS PLATE IV · {n} TARGETS</text>
+  <text x="33" y="187" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.0">GITHUB GRAPHQL · {n} TARGETS · UPDATED {datetime.date.today().isoformat()}</text>
 {score0}
 {chr(10).join(score_texts)}
   <text x="752" y="187" text-anchor="end" fill="#726C62" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5">LESS</text>
