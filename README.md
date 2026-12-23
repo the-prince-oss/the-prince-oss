@@ -1,169 +1,75 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050816,50:0B2535,100:00D1B2&text=THE%20PRINCE&fontColor=EAFDFC&fontSize=65&fontAlignY=48&desc=SOFTWARE%20ENGINEER%20%2F%20OPEN%20SOURCE%20CONTRIBUTOR&descSize=13&descAlignY=68&animation=fadeIn" width="100%" />
+<img src="./assets/masthead.svg" width="100%" alt="the-prince-oss editorial masthead" />
 
 <br/>
 
-`ENGINEERING / SYSTEMS / OPEN SOURCE / EXPERIMENTS`
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-the--prince--oss-101827?style=for-the-badge&logo=github&logoColor=00D1B2)](https://github.com/the-prince-oss)
-[![Open Source](https://img.shields.io/badge/OPEN_SOURCE-ACTIVE-101827?style=for-the-badge&logo=opensourceinitiative&logoColor=00D1B2)](https://github.com/the-prince-oss)
+<img src="./assets/selected-repos.svg" width="100%" alt="Selected repositories: meshery/meshery, darnitdevorg/darnit, bear-inherited-risk-pilot, EnvSentry" />
 
 </div>
 
----
+<br/>
 
-## `> whoami`
+## `INDEX` · Open-Source Links
 
-```bash
-$ whoami
-the-prince-oss
-
-$ cat /etc/profile
-CS-AI Undergraduate | Open Source Contributor
-Open Source Contributor
-Problem Solver
-Builder of things that work.
-
-$ current_mission
-Building reliable systems.
-Exploring engineering at scale.
-Contributing to open source.
-```
-
-I enjoy understanding how things work beneath the surface — from backend systems and developer tooling to interfaces and infrastructure.
-
-I don't just want to write code. I want to understand the systems behind it.
+- **[meshery/meshery](https://github.com/meshery/meshery)** — 9 merged upstream PRs (CNCF)
+- **[darnitdevorg/darnit](https://github.com/darnitdevorg/darnit)** — 4 merged upstream PRs (OpenSSF)
+- **[bear-inherited-risk-pilot](https://github.com/the-prince-oss/bear-inherited-risk-pilot)** — OpenSSF BEAR inherited dependency risk analysis pilot
+- **[EnvSentry](https://github.com/the-prince-oss/EnvSentry)** — Zero-dependency `.env` validator CLI and Node.js library
 
 ---
 
-## `> engineering_dashboard`
+## `01` · Selected Merged Pull Requests
+
+### OpenSSF Darnit (`darnitdevorg/darnit`)
+
+| PR | Summary |
+|---|---|
+| [#1269](https://github.com/darnitdevorg/darnit/pull/1269) | Preserved missing `security_severity` values as `None` in `matches_filter` while keeping explicit `0.0`. |
+| [#1252](https://github.com/darnitdevorg/darnit/pull/1252) | Supported braced `${VAR}` syntax in `substitute_dollar_vars` with regression tests. |
+| [#1160](https://github.com/darnitdevorg/darnit/pull/1160) | Hardened `darnit-amber` run verification (DSSE in-toto validation & credential handling). |
+| [#884](https://github.com/darnitdevorg/darnit/pull/884) | Decoded `gh` and `exec` subprocess output as UTF-8 across platforms. |
+
+### CNCF Meshery (`meshery/meshery`)
+
+| PR | Summary |
+|---|---|
+| [#26204](https://github.com/meshery/meshery/pull/26204) | Displayed allocated `nodePort` values in the Service table `Ports` column. |
+| [#26048](https://github.com/meshery/meshery/pull/26048) | Re-enabled excluded registry Vitest suites and added permission-denied coverage. |
+| [#25974](https://github.com/meshery/meshery/pull/25974) | Documented UI design-system and audit guardrails across contributor guides. |
+| [#25860](https://github.com/meshery/meshery/pull/25860) | Resolved relative token paths in `mesheryctl system token create`. |
+| [#25817](https://github.com/meshery/meshery/pull/25817) | Fixed `MesheryProgressBar` persistent snackbar lifecycle and cleanup. |
+| [#25700](https://github.com/meshery/meshery/pull/25700) | Safely parsed adapter locations and matched Docker containers by identity. |
+| [#25557](https://github.com/meshery/meshery/pull/25557) | Safely parsed broker endpoints and closed TCP probes. |
+| [#25366](https://github.com/meshery/meshery/pull/25366) | Fixed exact digit-run and natural pre-release version sorting. |
+| [#25240](https://github.com/meshery/meshery/pull/25240) | Added nullish and non-array guards to multi-context UI helpers. |
+
+---
+
+## `02` · Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,express,postgres,mongodb,git,githubactions&theme=dark" alt="Tech Stack" />
+</p>
+
+- **Languages:** Python, JavaScript, TypeScript
+- **Backend & Data:** Node.js, Express, REST APIs, PostgreSQL, MongoDB
+- **Frontend:** React
+- **Tooling & Quality:** Git, GitHub Actions, Automated Testing, Debugging, CLI Tooling
+
+---
 
 <div align="center">
 
 <a href="https://github.com/the-prince-oss">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=the-prince-oss&show_icons=true&hide_border=true&bg_color=080D18&title_color=00D1B2&icon_color=00D1B2&text_color=C9D1D9&rank_icon=github" />
-</a>
-
-<a href="https://github.com/the-prince-oss">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-prince-oss&layout=compact&hide_border=true&bg_color=080D18&title_color=00D1B2&text_color=C9D1D9" />
-</a>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=the-prince-oss&hide_border=true&background=080D18&ring=00D1B2&fire=00D1B2&currStreakLabel=00D1B2&sideLabels=C9D1D9&dates=8492A6" width="65%" />
-
-</div>
-
----
-
-## `> open_source.log`
-
-**Selected merged pull requests**
-
-### `01 // DARNIT`
-
-<sub>SECURITY · CORE ENGINEERING · RELIABILITY</sub>
-
-| Pull Request | Engineering impact |
-|:--|:--|
-| [#1160 — Run verification](https://github.com/darnitdevorg/darnit/pull/1160) | Hardened verification and credential handling. |
-| [#1252 — Environment variables](https://github.com/darnitdevorg/darnit/pull/1252) | Added braced `${VAR}` substitution support. |
-| [#1269 — Severity filtering](https://github.com/darnitdevorg/darnit/pull/1269) | Fixed handling of missing security severity values. |
-| [#884 — UTF-8 subprocess output](https://github.com/darnitdevorg/darnit/pull/884) | Improved cross-platform subprocess decoding. |
-
-### `02 // MESHERY`
-
-<sub>BACKEND · FRONTEND · TESTING · DEVELOPER EXPERIENCE</sub>
-
-| Pull Request | Engineering impact |
-|:--|:--|
-| [#26204 — NodePort display](https://github.com/meshery/meshery/pull/26204) | Fixed allocated NodePort visibility. |
-| [#26048 — Registry tests](https://github.com/meshery/meshery/pull/26048) | Re-enabled UI test suites and added permission coverage. |
-| [#25974 — Design system docs](https://github.com/meshery/meshery/pull/25974) | Documented UI design and audit guardrails. |
-| [#25860 — Token paths](https://github.com/meshery/meshery/pull/25860) | Fixed relative token path resolution. |
-| [#25817 — Snackbar lifecycle](https://github.com/meshery/meshery/pull/25817) | Improved UI lifecycle and cleanup. |
-| [#25700 — Adapter parsing](https://github.com/meshery/meshery/pull/25700) | Improved adapter parsing and Docker identity matching. |
-| [#25366 — Version sorting](https://github.com/meshery/meshery/pull/25366) | Implemented more reliable natural version sorting. |
-| [#25557 — Broker endpoints](https://github.com/meshery/meshery/pull/25557) | Improved safe endpoint parsing and TCP cleanup. |
-| [#25240 — Multi-context helpers](https://github.com/meshery/meshery/pull/25240) | Added defensive guards for invalid helper inputs. |
-
----
-
-## `> tech_stack --list`
-
-<div align="center">
-
-### LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" />
-
-### DEVELOPMENT
-<img src="https://skillicons.dev/icons?i=react,nodejs,postgres,git,github&theme=dark" />
-
-### INFRASTRUCTURE & TOOLS
-<img src="https://skillicons.dev/icons?i=linux,vscode,bash&theme=dark" />
-
-</div>
-
----
-
-## `> system_architecture`
-
-```text
-                 ┌─────────────────────────┐
-                 │       AN IDEA           │
-                 └────────────┬────────────┘
-                              │
-                              ▼
-                 ┌─────────────────────────┐
-                 │     EXPLORE & DESIGN    │
-                 └────────────┬────────────┘
-                              │
-                              ▼
-                 ┌─────────────────────────┐
-                 │    BUILD & IMPLEMENT   │
-                 └────────────┬────────────┘
-                              │
-                              ▼
-                 ┌─────────────────────────┐
-                 │   TEST & DEBUG         │
-                 └────────────┬────────────┘
-                              │
-                              ▼
-                 ┌─────────────────────────┐
-                 │   SHIP & IMPROVE       │
-                 └─────────────────────────┘
-```
-
----
-
-## `> activity_stream`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=the-prince-oss&bg_color=080D18&color=C9D1D9&line=00D1B2&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### `while(alive) { build(); learn(); repeat(); }`
-
-**OPEN TO BUILDING INTERESTING THINGS.**
-
-<a href="https://github.com/the-prince-oss">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-00D1B2?style=for-the-badge&logo=github&logoColor=080D18" />
+  <img src="https://img.shields.io/badge/GITHUB-THE--PRINCE--OSS-D64531?style=for-the-badge&logo=github&logoColor=12110E" alt="GitHub" />
 </a>
 <a href="mailto:pks.official09@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL_ME-080D18?style=for-the-badge&logo=gmail&logoColor=00D1B2" />
+  <img src="https://img.shields.io/badge/EMAIL-PKS.OFFICIAL09%40GMAIL.COM-161511?style=for-the-badge&logo=gmail&logoColor=F2ECE1" alt="Email" />
 </a>
 
 <br/><br/>
 
-<sub>ENGINEERED WITH CURIOSITY · POWERED BY COFFEE · DEBUGGED WITH PATIENCE</sub>
+<sub>EDITION 2026 · CS-AI UNDERGRADUATE · OPEN-SOURCE CONTRIBUTOR</sub>
 
 </div>
