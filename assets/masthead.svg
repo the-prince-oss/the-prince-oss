@@ -9,7 +9,7 @@
   <line x1="32" y1="46" x2="848" y2="46" stroke="#2A2722" stroke-width="1"/>
   <!-- Masthead serif title -->
   <text x="32" y="114" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="52" font-weight="700" letter-spacing="-0.8">the-prince-oss<tspan fill="#D64531">.</tspan></text>
-  <text x="34" y="140" fill="#B8B0A0" font-family="Georgia, 'Times New Roman', Times, serif" font-size="15" font-style="italic">Prince Kumar Singh · CS-AI Undergraduate · Open-Source Contributor</text>
+  <text x="34" y="140" fill="#B8B0A0" font-family="Georgia, 'Times New Roman', Times, serif" font-size="15" font-style="italic">Prince Kumar Singh · CS-AI Undergrad · Backend &amp; Developer Tooling</text>
   <!-- Right stats column -->
   <line x1="650" y1="62" x2="650" y2="146" stroke="#2A2722" stroke-width="1"/>
   <text x="670" y="80" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4">UPSTREAM MERGED</text>
