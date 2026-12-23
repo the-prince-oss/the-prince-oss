@@ -97,13 +97,13 @@ I don't just want to write code. I want to understand the systems behind it.
 <div align="center">
 
 ### LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,go,js,ts&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" />
 
 ### DEVELOPMENT
-<img src="https://skillicons.dev/icons?i=react,nodejs,postgres,docker,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,postgres,git,github&theme=dark" />
 
 ### INFRASTRUCTURE & TOOLS
-<img src="https://skillicons.dev/icons?i=kubernetes,linux,vscode,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,vscode,bash&theme=dark" />
 
 </div>
 
@@ -157,6 +157,9 @@ I don't just want to write code. I want to understand the systems behind it.
 
 <a href="https://github.com/the-prince-oss">
 <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-00D1B2?style=for-the-badge&logo=github&logoColor=080D18" />
+</a>
+<a href="mailto:pks.official09@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL_ME-080D18?style=for-the-badge&logo=gmail&logoColor=00D1B2" />
 </a>
 
 <br/><br/>
