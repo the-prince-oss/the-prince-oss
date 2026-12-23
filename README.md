@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=the-prince-oss&bg_color=12110E&color=B8B0A0&line=D64531&point=F2ECE1&area=true&area_color=D64531&hide_border=false&border_color=2A2722&title_color=F2ECE1&custom_title=CONTRIBUTION%20ACTIVITY%20%E2%80%94%20%40the-prince-oss" width="100%" alt="Live GitHub Contribution Activity" />
+<img src="./assets/activity.svg" width="100%" alt="Contribution activity heatmap" />
 
 <br/>
 
