@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="186" viewBox="0 0 880 186" role="img" aria-label="Contribution activity heatmap">
-  <rect width="880" height="186" fill="#12110E"/>
-  <rect x="0.5" y="0.5" width="879" height="185" fill="none" stroke="#2A2722"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Contribution activity heatmap">
+  <rect width="880" height="210" fill="#12110E"/>
+  <rect x="0.5" y="0.5" width="879" height="209" fill="none" stroke="#2A2722"/>
   <text x="20" y="24" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="13" font-weight="700" letter-spacing="1.2">CONTRIBUTION ACTIVITY</text>
   <text x="860" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">@THE-PRINCE-OSS · LIVE SNAPSHOT</text>
   <line x1="20" y1="34" x2="860" y2="34" stroke="#2A2722" stroke-width="1"/>
@@ -375,12 +375,26 @@
   <rect x="828" y="63" width="12" height="12" rx="2" fill="#993B2C"><title>2026-12-21: 4 contributions</title></rect>
   <rect x="828" y="78" width="12" height="12" rx="2" fill="#993B2C"><title>2026-12-22: 4 contributions</title></rect>
   <rect x="828" y="93" width="12" height="12" rx="2" fill="#F2ECE1"><title>2026-12-23: 17 contributions</title></rect>
-  <text x="20" y="170" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.1">129 CONTRIBUTIONS · LAST 12 MONTHS</text>
-  <text x="744" y="170" text-anchor="end" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">LESS</text>
-  <rect x="752" y="160" width="10" height="10" rx="2" fill="#201E19"/>
-  <rect x="766" y="160" width="10" height="10" rx="2" fill="#5A2C23"/>
-  <rect x="780" y="160" width="10" height="10" rx="2" fill="#993B2C"/>
-  <rect x="794" y="160" width="10" height="10" rx="2" fill="#D64531"/>
-  <rect x="808" y="160" width="10" height="10" rx="2" fill="#F2ECE1"/>
-  <text x="826" y="170" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">MORE</text>
+  <text x="20" y="194" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.1">129 CONTRIBUTIONS · LAST 12 MONTHS</text>
+  <text x="744" y="194" text-anchor="end" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">LESS</text>
+  <rect x="752" y="184" width="10" height="10" rx="2" fill="#201E19"/>
+  <rect x="766" y="184" width="10" height="10" rx="2" fill="#5A2C23"/>
+  <rect x="780" y="184" width="10" height="10" rx="2" fill="#993B2C"/>
+  <rect x="794" y="184" width="10" height="10" rx="2" fill="#D64531"/>
+  <rect x="808" y="184" width="10" height="10" rx="2" fill="#F2ECE1"/>
+  <text x="826" y="194" fill="#6F695E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">MORE</text>
+  <!-- Space Shooter ship + laser (pure SVG animation) -->
+  <g transform="translate(0, 0)">
+    <animateTransform attributeName="transform" type="translate"
+      values="80,158; 790,158; 420,158; 160,158; 640,158; 80,158"
+      dur="18s" repeatCount="indefinite" />
+    <!-- Laser pulse -->
+    <rect x="-1.5" y="-12" width="3" height="10" rx="1" fill="#D64531">
+      <animate attributeName="y" values="-10; -96; -10" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1; 0.9; 0; 0" keyTimes="0; 0.45; 0.5; 1" dur="1.8s" repeatCount="indefinite" />
+    </rect>
+    <!-- Ship body -->
+    <polygon points="0,0 -8,14 0,10 8,14" fill="#F2ECE1" stroke="#D64531" stroke-width="1"/>
+    <circle cx="0" cy="7" r="1.8" fill="#D64531"/>
+  </g>
 </svg>
