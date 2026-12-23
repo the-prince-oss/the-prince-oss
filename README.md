@@ -62,9 +62,13 @@ I believe good open source contributions aren't just about adding features. They
 | [Relative token paths](https://github.com/meshery/meshery/pull/25860) | Fixed relative token path resolution in mesheryctl. |
 | [Progress bar lifecycle](https://github.com/meshery/meshery/pull/25817) | Improved snackbar lifecycle and cleanup behavior. |
 | [Adapter parsing and Docker identity](https://github.com/meshery/meshery/pull/25700) | Improved safe adapter location parsing and container matching. |
-| [Version sorting](https://github.com/meshery/meshery/pull/25366) | Improved natural version and pre-release sorting. |
 | [Broker endpoint handling](https://github.com/meshery/meshery/pull/25557) | Improved safe endpoint parsing and TCP connection cleanup. |
+| [Version sorting](https://github.com/meshery/meshery/pull/25366) | Improved natural version and pre-release sorting. |
 | [Multi-context helper guards](https://github.com/meshery/meshery/pull/25240) | Added nullish and non-array safeguards to UI helpers. |
+
+### Featured Project
+
+- **[bear-inherited-risk-pilot](https://github.com/the-prince-oss/bear-inherited-risk-pilot)** — Independent Python pilot analyzing inherited supply-chain risk across npm and PyPI using deps.dev, OpenSSF Scorecard, OSV, and CycloneDX SBOMs.
 
 ---
 
@@ -72,13 +76,13 @@ I believe good open source contributions aren't just about adding features. They
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,go,js,ts,react,nodejs,postgres,docker,kubernetes,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,postgres,docker,kubernetes,git&theme=dark" />
 
 </div>
 
 **Areas I work with**
 
-- **Languages:** Python, Go, JavaScript, TypeScript
+- **Languages:** Python, JavaScript, TypeScript
 - **Backend:** Node.js, APIs, server-side development
 - **Frontend:** React, UI engineering
 - **Databases:** PostgreSQL
