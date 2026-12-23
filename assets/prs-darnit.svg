@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="208" viewBox="0 0 880 208" role="img" aria-label="darnitdevorg/darnit">
+  <rect width="880" height="208" fill="#12110E"/>
+  <rect x="0.5" y="0.5" width="879" height="207" fill="none" stroke="#2A2722"/>
+  <text x="24" y="24" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.5">LEDGER 01 · OPENSSF</text>
+  <text x="856" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">4 MERGED PRs</text>
+  <text x="24" y="45" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" font-weight="700">darnitdevorg/darnit</text>
+  <line x1="24" y1="56" x2="856" y2="56" stroke="#E8E2D5" stroke-width="1"/>
+  <text x="24" y="78" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#1269</text>
+  <text x="108" y="78" fill="#F2ECE1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Severity Filtering</text>
+  <text x="292" y="78" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Preserved missing security_severity as None; kept explicit 0.0 valid.</text>
+  <text x="856" y="78" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.0">MERGED</text>
+  <line x1="24" y1="90" x2="856" y2="90" stroke="#23201B" stroke-width="1"/>
+  <text x="24" y="112" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#1252</text>
+  <text x="108" y="112" fill="#F2ECE1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Env Var Substitution</text>
+  <text x="292" y="112" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Supported braced ${VAR} syntax in substitute_dollar_vars with tests.</text>
+  <text x="856" y="112" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.0">MERGED</text>
+  <line x1="24" y1="124" x2="856" y2="124" stroke="#23201B" stroke-width="1"/>
+  <text x="24" y="146" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#1160</text>
+  <text x="108" y="146" fill="#F2ECE1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Amber Verification</text>
+  <text x="292" y="146" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Hardened DSSE in-toto statement validation and credential handling.</text>
+  <text x="856" y="146" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.0">MERGED</text>
+  <line x1="24" y1="158" x2="856" y2="158" stroke="#23201B" stroke-width="1"/>
+  <text x="24" y="180" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#884</text>
+  <text x="108" y="180" fill="#F2ECE1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Subprocess UTF-8</text>
+  <text x="292" y="180" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Decoded gh and exec subprocess output as UTF-8 across platforms.</text>
+  <text x="856" y="180" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.0">MERGED</text>
+</svg>
