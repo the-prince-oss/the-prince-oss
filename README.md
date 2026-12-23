@@ -76,7 +76,7 @@ I believe good open source contributions aren't just about adding features. They
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,postgres,docker,kubernetes,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,postgres,git&theme=dark" />
 
 </div>
 
@@ -86,7 +86,7 @@ I believe good open source contributions aren't just about adding features. They
 - **Backend:** Node.js, APIs, server-side development
 - **Frontend:** React, UI engineering
 - **Databases:** PostgreSQL
-- **Dev Tools:** Git, Docker, CLI tooling
+- **Dev Tools:** Git, GitHub Actions, CLI tooling
 - **Engineering:** Testing, debugging, security, reliability
 
 ---
