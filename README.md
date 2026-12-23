@@ -22,7 +22,7 @@ $ whoami
 the-prince-oss
 
 $ cat /etc/profile
-Software Engineer
+CS-AI Undergraduate | Open Source Contributor
 Open Source Contributor
 Problem Solver
 Builder of things that work.
