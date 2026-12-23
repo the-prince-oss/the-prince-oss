@@ -4,6 +4,7 @@
   <text x="24" y="24" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.5">LEDGER 02 · CNCF</text>
   <text x="856" y="24" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">9 MERGED PRs</text>
   <text x="24" y="45" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" font-weight="700">meshery/meshery</text>
+  <text x="206" y="44" fill="#9E978A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">Backend reliability, CLI tooling, UI lifecycle, testing &amp; docs</text>
   <line x1="24" y1="56" x2="856" y2="56" stroke="#E8E2D5" stroke-width="1"/>
   <text x="24" y="78" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#26204</text>
   <text x="108" y="78" fill="#F2ECE1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Service Ports</text>
