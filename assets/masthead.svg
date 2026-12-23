@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="the-prince-oss Editorial Zine masthead">
+  <rect width="880" height="210" fill="#12110E"/>
+  <rect x="0.5" y="0.5" width="879" height="209" fill="none" stroke="#2A2722"/>
+  <!-- Top edition bar -->
+  <text x="32" y="29" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">EDITION 2026 · OPEN-SOURCE DISPATCH</text>
+  <text x="848" y="29" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">GITHUB.COM/THE-PRINCE-OSS</text>
+  <!-- Double rule -->
+  <line x1="32" y1="42" x2="848" y2="42" stroke="#E8E2D5" stroke-width="1.5"/>
+  <line x1="32" y1="46" x2="848" y2="46" stroke="#2A2722" stroke-width="1"/>
+  <!-- Masthead serif title -->
+  <text x="32" y="114" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="52" font-weight="700" letter-spacing="-0.8">the-prince-oss<tspan fill="#D64531">.</tspan></text>
+  <text x="34" y="140" fill="#B8B0A0" font-family="Georgia, 'Times New Roman', Times, serif" font-size="15" font-style="italic">CS-AI Undergraduate · Open-Source Contributor · Backend &amp; Developer Tooling</text>
+  <!-- Right stats column -->
+  <line x1="650" y1="62" x2="650" y2="146" stroke="#2A2722" stroke-width="1"/>
+  <text x="670" y="80" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4">UPSTREAM MERGED</text>
+  <text x="670" y="102" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-weight="700">13 PRs</text>
+  <text x="670" y="122" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">9 Meshery · 4 Darnit</text>
+  <text x="670" y="138" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.1">PYTHON · JS · TS · NODE</text>
+  <!-- Vermilion accent bar -->
+  <rect x="32" y="164" width="816" height="24" fill="#D64531"/>
+  <text x="46" y="180" fill="#12110E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">FOCUS  /  RELIABILITY · SUPPLY-CHAIN SECURITY · TESTING · DEVELOPER TOOLING</text>
+</svg>
