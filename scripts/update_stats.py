@@ -38,8 +38,17 @@ def replace_file(path: Path, replacements: list[tuple[str, str]]) -> bool:
     return False
 
 
+EXCLUDED_REPOS = [
+    "daksh7coder/creditwise-dashboard",
+    "devclub-nstru/DCODE-Smaple-Repo",
+]
+
+
 def main() -> None:
-    total = gh_search_count(f"is:pr is:merged author:{USERNAME} -user:{USERNAME}")
+    exclusions = " ".join(f"-repo:{repo}" for repo in EXCLUDED_REPOS)
+    total = gh_search_count(
+        f"is:pr is:merged author:{USERNAME} -user:{USERNAME} {exclusions}"
+    )
     meshery = gh_search_count(f"is:pr is:merged author:{USERNAME} repo:meshery/meshery")
     darnit = gh_search_count(f"is:pr is:merged author:{USERNAME} repo:darnitdevorg/darnit")
 
