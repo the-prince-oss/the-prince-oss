@@ -48,7 +48,7 @@
 <br/>
 
 <details>
-<summary><sub>DIRECT LINKS — REPOSITORIES &amp; ALL 16 MERGED PRs</sub></summary>
+<summary><sub>DIRECT LINKS — REPOSITORIES &amp; ALL 14 MERGED PRs</sub></summary>
 
 <br/>
 
