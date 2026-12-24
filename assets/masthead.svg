@@ -13,7 +13,7 @@
   <!-- Right stats column -->
   <line x1="650" y1="62" x2="650" y2="146" stroke="#2A2722" stroke-width="1"/>
   <text x="670" y="80" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4">UPSTREAM MERGED</text>
-  <text x="670" y="102" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-weight="700">14 PRs</text>
+  <text x="670" y="102" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-weight="700">16 PRs</text>
   <text x="670" y="122" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">10 Meshery · 4 Darnit</text>
   <text x="670" y="138" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.1">PYTHON · JS · TS · NODE</text>
   <!-- Vermilion accent bar -->
