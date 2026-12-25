@@ -48,7 +48,7 @@
 <br/>
 
 <details>
-<summary><sub>DIRECT LINKS — REPOSITORIES &amp; ALL 14 MERGED PRs</sub></summary>
+<summary><sub>DIRECT LINKS — REPOSITORIES &amp; ALL 15 MERGED PRs</sub></summary>
 
 <br/>
 
@@ -56,6 +56,6 @@
 
 **Darnit (4):** [#1269](https://github.com/darnitdevorg/darnit/pull/1269) · [#1252](https://github.com/darnitdevorg/darnit/pull/1252) · [#1160](https://github.com/darnitdevorg/darnit/pull/1160) · [#884](https://github.com/darnitdevorg/darnit/pull/884)
 
-**Meshery (10):** [#26729](https://github.com/meshery/meshery/pull/26729) · [#26204](https://github.com/meshery/meshery/pull/26204) · [#26048](https://github.com/meshery/meshery/pull/26048) · [#25974](https://github.com/meshery/meshery/pull/25974) · [#25860](https://github.com/meshery/meshery/pull/25860) · [#25817](https://github.com/meshery/meshery/pull/25817) · [#25700](https://github.com/meshery/meshery/pull/25700) · [#25557](https://github.com/meshery/meshery/pull/25557) · [#25366](https://github.com/meshery/meshery/pull/25366) · [#25240](https://github.com/meshery/meshery/pull/25240)
+**Meshery (11):** [#26729](https://github.com/meshery/meshery/pull/26729) · [#26204](https://github.com/meshery/meshery/pull/26204) · [#26048](https://github.com/meshery/meshery/pull/26048) · [#25974](https://github.com/meshery/meshery/pull/25974) · [#25860](https://github.com/meshery/meshery/pull/25860) · [#25817](https://github.com/meshery/meshery/pull/25817) · [#25700](https://github.com/meshery/meshery/pull/25700) · [#25557](https://github.com/meshery/meshery/pull/25557) · [#25366](https://github.com/meshery/meshery/pull/25366) · [#25240](https://github.com/meshery/meshery/pull/25240)
 
 </details>
