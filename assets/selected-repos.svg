@@ -9,7 +9,7 @@
     <rect width="430" height="118" rx="4" fill="#161511" stroke="#2A2722"/>
     <rect width="430" height="3.5" rx="2" fill="#D64531"/>
     <text x="20" y="26" fill="#D64531" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2">PLATE I · CNCF / LFX</text>
-    <text x="410" y="26" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">11 MERGED</text>
+    <text x="410" y="26" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">12 MERGED</text>
     <text x="20" y="54" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" font-weight="700">meshery/meshery</text>
     <text x="20" y="76" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Server parsing, CLI path resolution, UI lifecycle fixes,</text>
     <text x="20" y="92" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Vitest suites &amp; audit guardrails documentation.</text>
@@ -21,7 +21,7 @@
     <rect width="430" height="118" rx="4" fill="#161511" stroke="#2A2722"/>
     <rect width="430" height="3.5" rx="2" fill="#5B9BD5"/>
     <text x="20" y="26" fill="#5B9BD5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2">PLATE II · OPENSSF / LFX</text>
-    <text x="410" y="26" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">11 MERGED</text>
+    <text x="410" y="26" text-anchor="end" fill="#9E978A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">12 MERGED</text>
     <text x="20" y="54" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="21" font-weight="700">darnitdevorg/darnit</text>
     <text x="20" y="76" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Amber run verification, braced env var substitution,</text>
     <text x="20" y="92" fill="#B8B0A0" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">severity filtering &amp; UTF-8 subprocess handling.</text>
