@@ -48,13 +48,13 @@
 <br/>
 
 <details>
-<summary><sub>DIRECT LINKS — REPOSITORIES &amp; ALL 19 MERGED PRs</sub></summary>
+<summary><sub>DIRECT LINKS — REPOSITORIES &amp; ALL 20 MERGED PRs</sub></summary>
 
 <br/>
 
 **Repositories:** [meshery/meshery](https://github.com/meshery/meshery) · [darnitdevorg/darnit](https://github.com/darnitdevorg/darnit) · [bear-inherited-risk-pilot](https://github.com/the-prince-oss/bear-inherited-risk-pilot) · [EnvSentry](https://github.com/the-prince-oss/EnvSentry)
 
-**Darnit (4):** [#1269](https://github.com/darnitdevorg/darnit/pull/1269) · [#1252](https://github.com/darnitdevorg/darnit/pull/1252) · [#1160](https://github.com/darnitdevorg/darnit/pull/1160) · [#884](https://github.com/darnitdevorg/darnit/pull/884)
+**Darnit (5):** [#1269](https://github.com/darnitdevorg/darnit/pull/1269) · [#1252](https://github.com/darnitdevorg/darnit/pull/1252) · [#1160](https://github.com/darnitdevorg/darnit/pull/1160) · [#884](https://github.com/darnitdevorg/darnit/pull/884)
 
 **Meshery (15):** [#27722](https://github.com/meshery/meshery/pull/27722) · [#27055](https://github.com/meshery/meshery/pull/27055) · [#26985](https://github.com/meshery/meshery/pull/26985) · [#26851](https://github.com/meshery/meshery/pull/26851) · [#26804](https://github.com/meshery/meshery/pull/26804) · [#26729](https://github.com/meshery/meshery/pull/26729) · [#26204](https://github.com/meshery/meshery/pull/26204) · [#26048](https://github.com/meshery/meshery/pull/26048) · [#25974](https://github.com/meshery/meshery/pull/25974) · [#25860](https://github.com/meshery/meshery/pull/25860) · [#25817](https://github.com/meshery/meshery/pull/25817) · [#25700](https://github.com/meshery/meshery/pull/25700) · [#25557](https://github.com/meshery/meshery/pull/25557) · [#25366](https://github.com/meshery/meshery/pull/25366) · [#25240](https://github.com/meshery/meshery/pull/25240)
 
